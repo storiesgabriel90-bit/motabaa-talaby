@@ -1,4 +1,4 @@
-const CACHE = 'motabaa-talaby-v1';
+const CACHE = 'gabriel-v2';
 const SHELL = ['/motabaa-talaby/', '/motabaa-talaby/manifest.webmanifest'];
 
 self.addEventListener('install', event => {
